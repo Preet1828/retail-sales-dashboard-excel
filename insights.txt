@@ -1,0 +1,5 @@
+Key Insights:
+- West region generated highest sales.
+- East region produced highest profit.
+- Technology category drove maximum revenue.
+- Sales volume does not always equal profitability.
